@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-30T12:47:45Z",
+  "generated": "2026-12-07T12:31:23Z",
   "papers": [
     {
       "id": "2608.03318",
@@ -290,6 +290,49 @@
       "venue": "SIAM Journal on Optimization"
     },
     {
+      "id": "W4362504322",
+      "title": "Urban Air Mobility",
+      "authors": [
+        "Liding Xu",
+        "Claudia D’Ambrosio",
+        "Sonia Haddad-Vanier",
+        "François X. Sillion"
+      ],
+      "abstract": null,
+      "published": "2022-09-21",
+      "venue": "Springer eBooks",
+      "type": "reference-entry",
+      "doi": "10.1007/978-3-030-54621-2_747-1",
+      "url": "https://doi.org/10.1007/978-3-030-54621-2_747-1",
+      "pdf": null,
+      "source": "openalex",
+      "members": [
+        "liding-xu"
+      ]
+    },
+    {
+      "id": "W4226426997",
+      "title": "Optimization in Wireless Networks",
+      "authors": [
+        "Antoine Oustry",
+        "Liding Xu",
+        "Sonia Haddad-Vanier",
+        "Juan-Antonio Cordero-Fuertes",
+        "Thomas Clausen"
+      ],
+      "abstract": null,
+      "published": "2022-09-21",
+      "venue": "Springer eBooks",
+      "type": "reference-entry",
+      "doi": "10.1007/978-3-030-54621-2_751-1",
+      "url": "https://doi.org/10.1007/978-3-030-54621-2_751-1",
+      "pdf": "https://hal.science/hal-03647212v1/file/Version_12_Octobre_Optimization_In_Wireless_Netwoks_2021%281%29.pdf",
+      "source": "openalex",
+      "members": [
+        "liding-xu"
+      ]
+    },
+    {
       "id": "W4224215815",
       "title": "Branch-and-Price for Energy Optimization in Multi-Hop Wireless Networks",
       "authors": [
@@ -364,7 +407,7 @@
       "type": "conference-paper",
       "doi": null,
       "url": "https://hal.science/hal-03597220",
-      "pdf": null,
+      "pdf": "https://hal.science/hal-03597220v1/file/ROADEF_2022_mod_le_de_document_LaTeX_2_.pdf",
       "source": "openalex",
       "members": [
         "liding-xu"
@@ -383,7 +426,7 @@
       "type": "conference-paper",
       "doi": null,
       "url": "https://hal.science/hal-03596249",
-      "pdf": null,
+      "pdf": "https://hal.science/hal-03596249v1/file/Xu_Vanier_Roadef_2022.pdf",
       "source": "openalex",
       "members": [
         "liding-xu"
