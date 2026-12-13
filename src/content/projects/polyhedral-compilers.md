@@ -4,7 +4,7 @@ title: MINLP and Polyhedral Methods for Compiler Optimization
 summary: Polyhedral and integer-programming methods for optimizing code on CPUs, GPUs and in tensor compilers.
 tags: [Polyhedral methods, CPU, GPU, Tensor compilers]
 members: [liding-xu]
-code: https://github.com/your-org
+code: https://github.com/System-Optimization-Group
 order: 1
 ---
 

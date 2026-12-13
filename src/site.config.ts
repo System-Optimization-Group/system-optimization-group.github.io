@@ -48,8 +48,8 @@ export const site: SiteText & {
     ],
   },
   address: ['11 Yuk Choi Road, Hung Hom, Kowloon', 'Hong Kong'],
-  email: 'group@example.org',
-  github: 'https://github.com/your-org',
+  email: 'sysopt.group@gmail.com',
+  github: 'https://github.com/System-Optimization-Group',
   nav: [
     { key: 'nav.research', href: '/research' },
     { key: 'nav.people', href: '/people' },
