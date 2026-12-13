@@ -319,7 +319,12 @@ def main() -> int:
             q = oa_papers.setdefault(pid.lower(), {**p, "members": set()})
             q["members"].update(lost)
 
-    meta = arxiv_metadata(sorted(arxiv_owners)) if arxiv_owners else {}
+    try:
+        meta = arxiv_metadata(sorted(arxiv_owners)) if arxiv_owners else {}
+    except Exception as e:  # noqa: BLE001
+        # arXiv is down or rate-limiting: keep the previously fetched metadata instead of failing the run.
+        print(f"  ! arXiv metadata failed ({e}); using previously fetched entries", file=sys.stderr)
+        meta = {}
     papers: list[dict] = []
     by_title: dict[str, dict] = {}
     for aid, who in arxiv_owners.items():
